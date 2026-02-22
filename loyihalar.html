@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loyihalar - AI LAB</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="theme-brown">
+    
+    <!-- Video Background -->
+    <div class="video-background" id="videoBackground">
+        <video id="bgVideo" autoplay loop muted playsinline></video>
+    </div>
+    
+    <!-- Animated Stars Background -->
+    <div class="stars-container">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="nav-logo">
+                <a href="index.html">AI LAB</a>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" data-translate="nav.home">Bosh sahifa</a></li>
+                <li><a href="intellekt.html" data-translate="nav.ai">Sun'iy intellekt</a></li>
+                <li><a href="loyihalar.html" class="active" data-translate="nav.projects">Loyihalar</a></li>
+                <li><a href="boshqaruv.html" data-translate="nav.dashboard">Boshqaruv paneli</a></li>
+                <li><a href="aichat.html" data-translate="nav.aichat">AI Chat</a></li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="theme-btn" id="themeBtn" title="Mavzu o'zgartirish">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </button>
+                
+
+                <!-- Language Switcher - обновленный список из 9 языков -->
+                <div class="language-selector">
+                    <button class="lang-btn" id="langBtn">
+                        <span id="currentLang">UZ</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <ul class="lang-menu" id="langMenu">
+                        <li><button data-lang="uz">O'zbek</button></li>
+                        <li><button data-lang="ru">Русский</button></li>
+                        <li><button data-lang="en">English</button></li>
+                        <li><button data-lang="zh">中文 (Китайский)</button></li>
+                        <li><button data-lang="ar">العربية (Арабский)</button></li>
+                        <li><button data-lang="de">Deutsch (Немецкий)</button></li>
+                        <li><button data-lang="it">Italiano (Итальянский)</button></li>
+                        <li><button data-lang="tr">Türkçe (Турецкий)</button></li>
+                        <li><button data-lang="es">Español (Испанский)</button></li>
+                    </ul>
+                </div>
+                
+                <a href="boglanish.html" class="connect-btn" data-translate="nav.connect">Bog'lanish</a>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <main class="page-content">
+        <div class="page-header">
+            <h1 data-translate="projects.title">Loyihalar</h1>
+            <p data-translate="projects.subtitle">Faol tadqiqot loyihalarimiz va ishlanmalar</p>
+        </div>
+        
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-status active" data-translate="projects.status.active">Faol</div>
+                <h3 data-translate="projects.p1.title">Animatsiyalar va dizaynlar</h3>
+                <p data-translate="projects.p1.desc">Xar bir loyihalardagi animatsiyalar va dizaynlar</p>
+                <div class="project-meta">
+                    <span class="project-progress">
+                        <div class="progress-bar" style="--progress: 75%"></div>
+                        <span class="progress-text">75%</span>
+                    </span>
+                    <span class="project-date">2026</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <a href="https://t.me/wikipedia_6_modul_bot" target="_blank" style="text-decoration-line: none;">
+                    <div class="project-status active" data-translate="projects.status.active">Faol</div>
+                    <h3 data-translate="projects.p2.title">Wikipedia bot</h3>
+                    <p data-translate="projects.p2.desc">Bu yuz foyiz ishlaydigan wikipedia ai chat</p>
+                    <div class="project-meta">
+                        <span class="project-progress">
+                            <div class="progress-bar" style="--progress: 60%"></div>
+                            <span class="progress-text">60%</span>
+                        </span>
+                        <span class="project-date">2026</span>
+                    </div>
+                </a>
+            </div>
+
+            
+            <div class="project-card">
+                <div class="project-status active" data-translate="projects.status.active">Faol</div>
+                <h3 data-translate="projects.p3.title">Funksiyalar</h3>
+                <p data-translate="projects.p3.desc">Bu har bir loyihalarimning battonlari</p>
+                <div class="project-meta">
+                    <span class="project-progress">
+                        <div class="progress-bar" style="--progress: 45%"></div>
+                        <span class="progress-text">45%</span>
+                    </span>
+                    <span class="project-date">2025-2026</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-status research" data-translate="projects.status.research">Tadqiqot</div>
+                <h3 data-translate="projects.p4.title">Generate AI</h3>
+                <p data-translate="projects.p4.desc">Sun'iy intellekt orqali rasmlar va videolar yaratish</p>
+                <div class="project-meta">
+                    <span class="project-progress">
+                        <div class="progress-bar" style="--progress: 30%"></div>
+                        <span class="progress-text">30%</span>
+                    </span>
+                    <span class="project-date">2026</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-status active" data-translate="projects.status.active">Faol</div>
+                <h3 data-translate="projects.p5.title">Til tarjimon</h3>
+                <p data-translate="projects.p5.desc">Ko'p tilli real vaqt tarjima tizimi</p>
+                <div class="project-meta">
+                    <span class="project-progress">
+                        <div class="progress-bar" style="--progress: 80%"></div>
+                        <span class="progress-text">80%</span>
+                    </span>
+                    <span class="project-date">2026</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-status planning" data-translate="projects.status.planning">Rejalashtirish</div>
+                <h3 data-translate="projects.p6.title">Ai Chat</h3>
+                <p data-translate="projects.p6.desc">Savollarni analiz qilib ularga to'g'ri javob berish va rasmlarni tahlil qilish.</p>
+                <div class="project-meta">
+                    <span class="project-progress">
+                        <div class="progress-bar" style="--progress: 15%"></div>
+                        <span class="progress-text">15%</span>
+                    </span>
+                    <span class="project-date">2026</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="translations-extended.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

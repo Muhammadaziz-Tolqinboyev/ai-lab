@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat - AI LAB</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="theme-brown">
+    
+    <!-- Video Background -->
+    <div class="video-background" id="videoBackground">
+        <video id="bgVideo" autoplay loop muted playsinline></video>
+    </div>
+    
+    <!-- Animated Stars Background -->
+    <div class="stars-container">
+        <div class="stars"></div>
+        <div class="stars2"></div>
+        <div class="stars3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-logo">
+                <a href="index.html">AI LAB</a>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" data-translate="nav.home">Bosh sahifa</a></li>
+                <li><a href="intellekt.html" data-translate="nav.ai">Sun'iy intellekt</a></li>
+                <li><a href="loyihalar.html" data-translate="nav.projects">Loyihalar</a></li>
+                <li><a href="boshqaruv.html" data-translate="nav.dashboard">Boshqaruv paneli</a></li>
+                <li><a href="aichat.html" class="active" data-translate="nav.aichat">AI Chat</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <button class="theme-btn" id="themeBtn" title="Mavzu o'zgartirish">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </button>
+
+                <!-- Language Switcher - обновленный список из 9 языков -->
+                <div class="language-selector">
+                    <button class="lang-btn" id="langBtn">
+                        <span id="currentLang">UZ</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <ul class="lang-menu" id="langMenu">
+                        <li><button data-lang="uz">O'zbek</button></li>
+                        <li><button data-lang="ru">Русский</button></li>
+                        <li><button data-lang="en">English</button></li>
+                        <li><button data-lang="zh">中文 (Китайский)</button></li>
+                        <li><button data-lang="ar">العربية (Арабский)</button></li>
+                        <li><button data-lang="de">Deutsch (Немецкий)</button></li>
+                        <li><button data-lang="it">Italiano (Итальянский)</button></li>
+                        <li><button data-lang="tr">Türkçe (Турецкий)</button></li>
+                        <li><button data-lang="es">Español (Испанский)</button></li>
+                    </ul>
+                </div>
+
+                <a href="boglanish.html" class="connect-btn" data-translate="nav.connect">Bog'lanish</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="page-content">
+        <div class="page-header">
+            <h1 data-translate="chat.title">AI Chat</h1>
+            <p data-translate="chat.subtitle">Sun'iy intellekt bilan suhbatlashing</p>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-sidebar">
+                <button class="new-chat-btn" id="newChatBtn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    <span data-translate="chat.new">Yangi suhbat</span>
+                </button>
+
+                <div class="chat-history">
+                    <h3 data-translate="chat.history">Tarix</h3>
+                    <div class="chat-history-list">
+                        <div class="chat-history-item active">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            <span data-translate="chat.sample1">Mashina o'rganishi haqida</span>
+                        </div>
+                        <div class="chat-history-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            <span data-translate="chat.sample2">Neyron tarmoqlar</span>
+                        </div>
+                        <div class="chat-history-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                            <span data-translate="chat.sample3">Python dasturlash</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-main">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="welcome-message">
+                        <div class="welcome-icon">
+                            <svg width="60" height="60" viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="50" r="30" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                                <circle cx="50" cy="50" r="20" stroke="currentColor" stroke-width="2" opacity="0.5"/>
+                                <circle cx="50" cy="50" r="10" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h2 data-translate="chat.welcome">Salom! Men AI assistentman</h2>
+                        <p data-translate="chat.welcomeDesc">Men sizga AI, dasturlash va texnologiyalar bo'yicha yordam bera olaman</p>
+                        
+                        <div class="quick-prompts">
+                            <button class="quick-prompt" data-translate="chat.prompt1">Neyron tarmoqlar qanday ishlaydi?</button>
+                            <button class="quick-prompt" data-translate="chat.prompt2">Python tilida kod yozishga yordam</button>
+                            <button class="quick-prompt" data-translate="chat.prompt3">Mashina o'rganishini o'rganish</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <form class="chat-input-form" id="chatForm">
+                        <input 
+                            type="text" 
+                            class="chat-input" 
+                            id="chatInput"
+                            placeholder="Xabar yozing..."
+                            data-translate-placeholder="chat.placeholder"
+                        >
+                        <button type="submit" class="chat-send-btn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="chat-info">
+                        <span data-translate="chat.info">AI LAB assistant • v2.0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="translations-extended.js"></script>
+    <script src="script.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>
